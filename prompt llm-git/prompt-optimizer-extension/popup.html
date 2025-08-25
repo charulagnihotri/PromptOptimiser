@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Prompt Optimizer</title>
+    <style>
+      @font-face {
+        font-family: "Papyrus";
+        src: local("Papyrus"), local("Papyrus Regular");
+      }
+
+      body {
+        width: 400px;
+        height: 500px;
+        margin: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        background: linear-gradient(
+          135deg,
+          red,
+          orange,
+          yellow,
+          green,
+          blue,
+          indigo,
+          violet
+        );
+        background-size: 300% 300%;
+        animation: rainbowShift 10s ease infinite;
+        font-family: "Papyrus", fantasy, cursive;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: #2c003e;
+      }
+
+      @keyframes rainbowShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      img {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 10px;
+        border-radius: 50%;
+        border: 2px solid white;
+        box-shadow: 0 0 6px #fff;
+      }
+
+      h1 {
+        font-size: 28px;
+        margin: 0 0 16px 0;
+        text-shadow: 1px 1px 2px white;
+      }
+
+      textarea {
+        width: 100%;
+        height: 100px;
+        padding: 10px;
+        font-family: "Papyrus", cursive;
+        font-size: 14px;
+        resize: vertical;
+        border: 2px dashed #5f27cd;
+        border-radius: 10px;
+        background-color: #fff7fc;
+        color: #3a003e;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        background-color: #5f27cd;
+        color: white;
+        font-family: "Papyrus", fantasy;
+        font-weight: bold;
+        font-size: 15px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #341f97;
+      }
+
+      pre {
+        width: 100%;
+        height: 220px;
+        margin-top: 12px;
+        padding: 10px;
+        background-color: rgba(255, 255, 255, 0.85);
+        border: 1px solid #5f27cd;
+        border-radius: 10px;
+        font-family: "Papyrus", fantasy;
+        font-size: 13px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+        color: #1c0030;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="icon.png" alt="Extension Icon" />
+    <h1>Prompt Optimizer</h1>
+    <textarea id="userPrompt" placeholder="Enter your prompt..."></textarea>
+    <button id="optimizeBtn">Optimize It!</button>
+    <pre id="result">Type here...</pre>
+    <script src="popup.js"></script>
+  </body>
+</html>
